@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Integration Party - Pamoja Tunainuka</title>
+    <link rel="shortcut icon" href="Logo/nip-favicon.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nip-purple': '#7C3AED',
+                        'nip-purple-dark': '#5B21B6',
+                        'nip-green': '#10B981',
+                        'nip-green-dark': '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse-slow {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: .7;
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-pulse-slow {
+            animation: pulse-slow 2s infinite;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px -10px rgba(124, 58, 237, 0.2);
+        }
+
+        .grape-icon {
+            background: linear-gradient(135deg, #7C3AED 0%, #10B981 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-white min-h-screen">
+    <!-- Header with Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo/Brand -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center">
+                        <i class="fas fa-grapes text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold bg-gradient-to-r from-nip-purple to-nip-green bg-clip-text text-transparent">
+                            NIP
+                        </h1>
+                        <p class="text-xs text-gray-600">Pamoja Tunainuka</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="nip-index.html" class="text-nip-purple font-semibold hover:text-nip-purple-dark transition-colors">Home</a>
+                    
+                    <!-- About Us Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center space-x-1 text-gray-700 hover:text-nip-purple transition-colors">
+                            <span>About Us</span>
+                            <i class="fas fa-chevron-down text-xs mt-1 transition-transform group-hover:rotate-180"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-100 py-2 z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-1 group-hover:translate-y-0">
+                            <a href="nip-about.html#history" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-book mr-2 text-nip-purple"></i> Our History
+                            </a>
+                            <a href="nip-about.html#leadership" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-users mr-2 text-nip-purple"></i> Leadership
+                            </a>
+                            <a href="nip-about.html#constitution" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-scroll mr-2 text-nip-purple"></i> Constitution
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="nip-news.html" class="text-gray-700 hover:text-nip-purple transition-colors">News & Media</a>
+                    
+                    <!-- Resource Center Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center space-x-1 text-gray-700 hover:text-nip-purple transition-colors">
+                            <span>Resource Center</span>
+                            <i class="fas fa-chevron-down text-xs mt-1 transition-transform group-hover:rotate-180"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-100 py-2 z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-1 group-hover:translate-y-0">
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-file-pdf mr-2 text-nip-purple"></i> Documents
+                            </a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-video mr-2 text-nip-purple"></i> Media Gallery
+                            </a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-purple-50 hover:text-nip-purple transition-colors">
+                                <i class="fas fa-newspaper mr-2 text-nip-purple"></i> Publications
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="nip-contact.html" class="text-gray-700 hover:text-nip-purple transition-colors">Contact</a>
+                    
+                    <a href="nip-volunteer.html" class="px-6 py-2 bg-gradient-to-r from-nip-purple to-nip-green text-white rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105">
+                        Register
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobileMenuButton" class="text-gray-700 hover:text-nip-purple">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t py-4 px-4">
+            <div class="space-y-4">
+                <a href="nip-index.html" class="block py-2 text-nip-purple font-semibold">
+                    <i class="fas fa-home mr-2"></i> Home
+                </a>
+                <a href="nip-about.html" class="block py-2 text-gray-700 hover:text-nip-purple transition-colors">
+                    <i class="fas fa-info-circle mr-2"></i> About Us
+                </a>
+                <a href="nip-news.html" class="block py-2 text-gray-700 hover:text-nip-purple transition-colors">
+                    <i class="fas fa-newspaper mr-2"></i> News & Media
+                </a>
+                <a href="nip-contact.html" class="block py-2 text-gray-700 hover:text-nip-purple transition-colors">
+                    <i class="fas fa-envelope mr-2"></i> Contact
+                </a>
+                <a href="nip-volunteer.html" class="block py-2 px-4 bg-gradient-to-r from-nip-purple to-nip-green text-white rounded-full text-center">
+                    Register
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-r from-nip-purple to-nip-purple-dark text-white py-20 overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+            </div>
+            
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="max-w-4xl mx-auto text-center animate-fade-in-up">
+                    <div class="mb-6">
+                        <i class="fas fa-grapes text-6xl mb-4 animate-pulse-slow"></i>
+                    </div>
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6">Building Unity, Driving Progress</h2>
+                    <p class="text-xl md:text-2xl mb-8 text-purple-100">
+                        Together we rise beyond ethnic, regional, and social divisions to create a cohesive, prosperous Kenya anchored in the Constitution of Kenya (2010).
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <a href="nip-volunteer.html" class="px-8 py-4 bg-white text-nip-purple rounded-full font-semibold hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                            <i class="fas fa-user-plus mr-2"></i> Join the Movement
+                        </a>
+                        <a href="nip-about.html" class="px-8 py-4 bg-transparent border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-nip-purple transition-all duration-300">
+                            <i class="fas fa-info-circle mr-2"></i> Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Mission Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Vision Card -->
+                        <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg card-hover transition-all duration-300">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-4">
+                                    <i class="fas fa-eye text-white text-xl"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-800">Our Vision</h3>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed">
+                                To create a fully unified Kenya where every citizen, regardless of ethnicity, region, or social background, has equal opportunities to thrive and contribute to national prosperity and sustainable development.
+                            </p>
+                        </div>
+
+                        <!-- Mission Card -->
+                        <div class="bg-gradient-to-br from-green-50 to-white p-8 rounded-xl shadow-lg card-hover transition-all duration-300">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-green to-nip-purple flex items-center justify-center mr-4">
+                                    <i class="fas fa-bullseye text-white text-xl"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-800">Our Mission</h3>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed">
+                                To champion good governance, inclusivity, and accountability while promoting policies that transcend divisive narratives and unite Kenyans under a shared vision of progress, justice, and equality for all.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="py-16 bg-gradient-to-br from-purple-50 to-green-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Core Values</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        The principles that guide every decision we make and every action we take
+                    </p>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Integrity -->
+                    <div class="bg-white p-6 rounded-xl shadow-md card-hover transition-all duration-300 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Integrity</h3>
+                        <p class="text-gray-600 text-sm">
+                            Upholding honesty, transparency, and ethical conduct in all aspects of governance and party operations.
+                        </p>
+                    </div>
+
+                    <!-- Inclusivity -->
+                    <div class="bg-white p-6 rounded-xl shadow-md card-hover transition-all duration-300 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-nip-purple to-nip-purple-dark flex items-center justify-center">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Inclusivity</h3>
+                        <p class="text-gray-600 text-sm">
+                            Ensuring every Kenyan, regardless of background, has a voice and equal opportunities in our society.
+                        </p>
+                    </div>
+
+                    <!-- Accountability -->
+                    <div class="bg-white p-6 rounded-xl shadow-md card-hover transition-all duration-300 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-nip-green to-nip-green-dark flex items-center justify-center">
+                            <i class="fas fa-balance-scale text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Accountability</h3>
+                        <p class="text-gray-600 text-sm">
+                            Taking responsibility for actions and ensuring leaders are answerable to the people they serve.
+                        </p>
+                    </div>
+
+                    <!-- Patriotism -->
+                    <div class="bg-white p-6 rounded-xl shadow-md card-hover transition-all duration-300 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-red-500 to-orange-500 flex items-center justify-center">
+                            <i class="fas fa-flag text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Patriotism</h3>
+                        <p class="text-gray-600 text-sm">
+                            Putting Kenya first and working tirelessly for the betterment of our nation and all its citizens.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Pillars Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Key Pillars</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        The foundation of our commitment to transforming Kenya
+                    </p>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Good Governance -->
+                    <div class="group relative bg-gradient-to-br from-purple-600 to-purple-700 p-8 rounded-2xl text-white shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                        <div class="absolute top-4 right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fas fa-landmark text-8xl"></i>
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 mb-4 rounded-full bg-white/20 flex items-center justify-center">
+                                <i class="fas fa-landmark text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Good Governance</h3>
+                            <ul class="space-y-2 text-purple-100">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Strengthening democratic institutions</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Combating corruption at all levels</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Promoting transparency and accountability</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Ensuring rule of law</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Economic Empowerment -->
+                    <div class="group relative bg-gradient-to-br from-green-600 to-green-700 p-8 rounded-2xl text-white shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                        <div class="absolute top-4 right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fas fa-chart-line text-8xl"></i>
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 mb-4 rounded-full bg-white/20 flex items-center justify-center">
+                                <i class="fas fa-chart-line text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Economic Empowerment</h3>
+                            <ul class="space-y-2 text-green-100">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Creating sustainable job opportunities</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Supporting entrepreneurship and innovation</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Equitable resource distribution</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Promoting inclusive economic growth</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Social Justice -->
+                    <div class="group relative bg-gradient-to-br from-orange-600 to-red-600 p-8 rounded-2xl text-white shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                        <div class="absolute top-4 right-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fas fa-hands-helping text-8xl"></i>
+                        </div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 mb-4 rounded-full bg-white/20 flex items-center justify-center">
+                                <i class="fas fa-hands-helping text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Social Justice</h3>
+                            <ul class="space-y-2 text-orange-100">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Ensuring equal rights for all citizens</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Protecting marginalized communities</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Improving healthcare and education access</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle mr-2 mt-1"></i>
+                                    <span>Promoting gender equality</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest News Preview -->
+        <section class="py-16 bg-gradient-to-br from-gray-50 to-purple-50">
+            <div class="container mx-auto px-4">
+                <div class="flex justify-between items-center mb-12">
+                    <div>
+                        <h2 class="text-4xl font-bold text-gray-800 mb-2">Latest News</h2>
+                        <p class="text-gray-600">Stay updated with our recent activities and announcements</p>
+                    </div>
+                    <a href="nip-news.html" class="hidden md:inline-flex items-center px-6 py-3 bg-gradient-to-r from-nip-purple to-nip-green text-white rounded-full hover:shadow-lg transition-all duration-300">
+                        View All News <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- News Card 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all duration-300">
+                        <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                            <i class="fas fa-bullhorn text-white text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-calendar mr-2"></i>
+                                <span>January 3, 2026</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-3">Youth Empowerment Program Launch</h3>
+                            <p class="text-gray-600 mb-4">
+                                NIP announces groundbreaking initiative to empower young Kenyans through skills training and entrepreneurship support...
+                            </p>
+                            <a href="nip-news.html" class="text-nip-purple font-semibold inline-flex items-center hover:text-nip-purple-dark transition-colors">
+                                Read More <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- News Card 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all duration-300">
+                        <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                            <i class="fas fa-handshake text-white text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-calendar mr-2"></i>
+                                <span>December 28, 2025</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-3">Community Outreach Success</h3>
+                            <p class="text-gray-600 mb-4">
+                                Our grassroots team successfully engaged with over 5,000 community members across three counties...
+                            </p>
+                            <a href="nip-news.html" class="text-nip-purple font-semibold inline-flex items-center hover:text-nip-purple-dark transition-colors">
+                                Read More <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- News Card 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all duration-300">
+                        <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                            <i class="fas fa-users text-white text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center text-sm text-gray-500 mb-2">
+                                <i class="fas fa-calendar mr-2"></i>
+                                <span>December 20, 2025</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-3">New Party Branches Established</h3>
+                            <p class="text-gray-600 mb-4">
+                                NIP expands its presence with new branches in 10 counties, bringing our message of unity closer to all Kenyans...
+                            </p>
+                            <a href="nip-news.html" class="text-nip-purple font-semibold inline-flex items-center hover:text-nip-purple-dark transition-colors">
+                                Read More <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8 md:hidden">
+                    <a href="nip-news.html" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-nip-purple to-nip-green text-white rounded-full hover:shadow-lg transition-all duration-300">
+                        View All News <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action: Volunteer -->
+        <section class="py-20 bg-gradient-to-r from-nip-purple to-nip-purple-dark text-white relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+            </div>
+            
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Become A Volunteer</h2>
+                    <p class="text-xl mb-8 text-purple-100">
+                        Join thousands of passionate Kenyans working at the grassroots to build a unified nation. Your voice matters, your action counts.
+                    </p>
+                    <a href="nip-volunteer.html" class="inline-flex items-center px-8 py-4 bg-white text-nip-purple rounded-full font-semibold text-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-hand-holding-heart mr-3"></i> Join Now
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-12">
+                <!-- Brand Column -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-lg bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-4">
+                            <i class="fas fa-grapes text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold">NIP</h2>
+                            <p class="text-sm text-gray-400">Pamoja Tunainuka</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Building a unified Kenya through good governance, inclusivity, and sustainable development.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-nip-purple transition-all duration-300 flex items-center justify-center">
+                            <i class="fab fa-facebook-f text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-blue-500 transition-all duration-300 flex items-center justify-center">
+                            <i class="fab fa-twitter text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-pink-600 transition-all duration-300 flex items-center justify-center">
+                            <i class="fab fa-instagram text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-red-600 transition-all duration-300 flex items-center justify-center">
+                            <i class="fab fa-youtube text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6 uppercase tracking-wider text-gray-300">Resources</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="nip-index.html" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2 text-nip-green"></i> Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="nip-about.html" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2 text-nip-green"></i> About Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="nip-news.html" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2 text-nip-green"></i> News & Media
+                            </a>
+                        </li>
+                        <li>
+                            <a href="nip-contact.html" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2 text-nip-green"></i> Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6 uppercase tracking-wider text-gray-300">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-file-pdf text-xs mr-3 w-4 text-center text-nip-green"></i> Party Constitution
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-book text-xs mr-3 w-4 text-center text-nip-green"></i> Manifesto
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-video text-xs mr-3 w-4 text-center text-nip-green"></i> Media Gallery
+                            </a>
+                        </li>
+                        <li>
+                            <a href="nip-volunteer.html" class="text-gray-400 hover:text-nip-green transition-colors duration-200 flex items-center">
+                                <i class="fas fa-user-plus text-xs mr-3 w-4 text-center text-nip-green"></i> Become a Member
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6 uppercase tracking-wider text-gray-300">Contact</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-nip-green"></i>
+                            <span>Macrina Building<br>Njiru Town, Nairobi<br>Kenya</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-nip-green"></i>
+                            <a href="mailto:info@nip.or.ke" class="hover:text-nip-green transition-colors">info@nip.or.ke</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-nip-green"></i>
+                            <a href="tel:+254700000000" class="hover:text-nip-green transition-colors">+254 700 000 000</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-6">
+                        <a href="nip-volunteer.html" class="inline-block px-6 py-3 bg-gradient-to-r from-nip-purple to-nip-green rounded-lg hover:shadow-lg transition-all duration-300">
+                            <i class="fas fa-heart mr-2"></i> Volunteer With Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-800 my-8"></div>
+
+            <!-- Bottom Footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-4 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Privacy Policy</a>
+                    <span class="text-gray-600">•</span>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Terms of Service</a>
+                    <span class="text-gray-600">•</span>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-200">Cookie Policy</a>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-gray-500 text-sm">© 2026 National Integration Party</span>
+                    <span class="text-gray-700 mx-2">|</span>
+                    <span class="text-gray-500 text-sm">All Rights Reserved</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

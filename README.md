@@ -40,10 +40,10 @@ A sleek and responsive **Job Board Landing Page** built with **HTML** and **Tail
 
 ```bash
 # Clone the repository
-git clone https://github.com/amdadislam01/job-board-connect.git
+git clone https://github.com/mathewekuwam/nip-pages.git
 
 # Navigate into project folder
-cd job-board-connect
+cd nip-pages
 
 
 

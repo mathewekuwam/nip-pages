@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Member - National Integration Party</title>
+    <link rel="shortcut icon" href="Logo/nip-favicon.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nip-purple': '#6a1b9a',
+                        'nip-purple-dark': '#5B21B6',
+                        'nip-green': '#10B981',
+                        'nip-green-dark': '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center">
+                        <i class="fas fa-grapes text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1
+                            class="text-2xl font-bold bg-gradient-to-r from-nip-purple to-nip-green bg-clip-text text-transparent">
+                            NIP</h1>
+                        <p class="text-xs text-gray-600">Pamoja Tunainuka</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="nip-index.html" class="text-gray-700 hover:text-nip-purple transition-colors">Home</a>
+                    <a href="nip-about.html" class="text-gray-700 hover:text-nip-purple transition-colors">About Us</a>
+                    <a href="nip-news.html" class="text-gray-700 hover:text-nip-purple transition-colors">News &
+                        Media</a>
+                    <a href="nip-contact.html" class="text-gray-700 hover:text-nip-purple transition-colors">Contact</a>
+                    <a href="nip-volunteer.html" class="text-nip-purple font-semibold">Register</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <!-- Header Card -->
+                <div class="bg-gradient-to-br from-nip-purple to-nip-purple-dark text-white rounded-3xl p-8 mb-8 shadow-2xl">
+                    <div class="text-center">
+                        <h2 class="text-4xl font-bold mb-4">Membership Recruitment Form (PPM1)</h2>
+                        <p class="text-purple-100 text-lg">Join the National Integration Party - Pamoja Tunainuka</p>
+                    </div>
+                </div>
+
+                <!-- Main Form Card -->
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                    
+                    <!-- Progress Steps -->
+                    <div class="px-6 py-6 border-b bg-gradient-to-r from-gray-50 to-white">
+                        <div class="flex justify-between items-center">
+                            <div class="step-indicator flex flex-col items-center" data-step="1">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-nip-purple to-nip-green text-white flex items-center justify-center font-bold shadow-md">
+                                    <span class="step-number">1</span>
+                                    <i class="fas fa-check step-check hidden"></i>
+                                </div>
+                                <span class="text-sm mt-2 text-nip-purple font-medium">Personal Info</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-gray-200 mx-2"></div>
+                            <div class="step-indicator flex flex-col items-center" data-step="2">
+                                <div class="w-12 h-12 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center font-bold">
+                                    <span class="step-number">2</span>
+                                    <i class="fas fa-check step-check hidden"></i>
+                                </div>
+                                <span class="text-sm mt-2 text-gray-500">Residence</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-gray-200 mx-2"></div>
+                            <div class="step-indicator flex flex-col items-center" data-step="3">
+                                <div class="w-12 h-12 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center font-bold">
+                                    <span class="step-number">3</span>
+                                    <i class="fas fa-check step-check hidden"></i>
+                                </div>
+                                <span class="text-sm mt-2 text-gray-500">Voter Info</span>
+                            </div>
+                            <div class="flex-1 h-1 bg-gray-200 mx-2"></div>
+                            <div class="step-indicator flex flex-col items-center" data-step="4">
+                                <div class="w-12 h-12 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center font-bold">
+                                    <span class="step-number">4</span>
+                                    <i class="fas fa-check step-check hidden"></i>
+                                </div>
+                                <span class="text-sm mt-2 text-gray-500">Declaration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-8 lg:p-12">
+                        <form id="membershipForm" class="space-y-8">
+                            
+                            <!-- Step 1: Personal Details -->
+                            <div class="form-step active" data-step="1">
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <span class="text-white font-bold">A</span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Personal Details</h3>
+                                </div>
+
+                                <div class="space-y-6">
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name <span class="text-red-500">*</span></label>
+                                        <input type="text" name="fullName" required placeholder="Enter your full name"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">National ID/Passport No. <span class="text-red-500">*</span></label>
+                                            <input type="text" name="idNumber" required placeholder="ID or Passport Number"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Date of Birth <span class="text-red-500">*</span></label>
+                                            <input type="date" name="dob" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Gender <span class="text-red-500">*</span></label>
+                                            <select name="gender" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="">Select Gender</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number <span class="text-red-500">*</span></label>
+                                            <input type="tel" name="phone" required placeholder="+254 7XX XXX XXX"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                                        <input type="email" name="email" placeholder="your.email@example.com"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-end mt-8">
+                                    <button type="button" class="next-step bg-gradient-to-r from-nip-purple to-nip-green text-white px-6 py-3 rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1 font-semibold">
+                                        Next: Residence <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Residence Information -->
+                            <div class="form-step hidden" data-step="2">
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <i class="fas fa-home text-white"></i>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Current Residence</h3>
+                                </div>
+
+                                <div class="space-y-6">
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">County of Residence <span class="text-red-500">*</span></label>
+                                            <select name="residenceCounty" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="">Select County</option>
+                                                <option>Nairobi</option>
+                                                <option>Mombasa</option>
+                                                <option>Kisumu</option>
+                                                <option>Nakuru</option>
+                                                <option>Uasin Gishu</option>
+                                                <option>Kiambu</option>
+                                                <option>Machakos</option>
+                                                <option>Kajiado</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Constituency <span class="text-red-500">*</span></label>
+                                            <input type="text" name="residenceConstituency" required placeholder="Your Constituency"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Ward <span class="text-red-500">*</span></label>
+                                            <input type="text" name="residenceWard" required placeholder="Your Ward"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div class="bg-purple-50 rounded-xl p-6 border border-purple-100">
+                                        <h4 class="font-semibold text-gray-800 mb-3 flex items-center">
+                                            <i class="fas fa-info-circle text-nip-purple mr-2"></i>
+                                            Additional Information
+                                        </h4>
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                            <div>
+                                                <label class="block text-sm font-semibold text-gray-700 mb-2">Do you have a disability?</label>
+                                                <select name="hasDisability" id="disabilitySelect"
+                                                    class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all appearance-none cursor-pointer">
+                                                    <option value="no">No</option>
+                                                    <option value="yes">Yes</option>
+                                                </select>
+                                            </div>
+                                            <div id="ncpwdField" class="hidden">
+                                                <label class="block text-sm font-semibold text-gray-700 mb-2">NCPWD Number</label>
+                                                <input type="text" name="ncpwdNumber" placeholder="Enter NCPWD Number"
+                                                    class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                            </div>
+                                            <div>
+                                                <label class="block text-sm font-semibold text-gray-700 mb-2">Religion (Optional)</label>
+                                                <input type="text" name="religion" placeholder="Your Religion"
+                                                    class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between mt-8">
+                                    <button type="button" class="prev-step bg-gray-200 text-gray-700 px-6 py-3 rounded-xl hover:bg-gray-300 transition-all font-semibold">
+                                        <i class="fas fa-arrow-left mr-2"></i> Back
+                                    </button>
+                                    <button type="button" class="next-step bg-gradient-to-r from-nip-purple to-nip-green text-white px-6 py-3 rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1 font-semibold">
+                                        Next: Voter Info <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Voter Registration -->
+                            <div class="form-step hidden" data-step="3">
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <i class="fas fa-vote-yea text-white"></i>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Voter Registration Details</h3>
+                                </div>
+
+                                <div class="space-y-6">
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">County of Voter Registration <span class="text-red-500">*</span></label>
+                                            <select name="voterCounty" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="">Select County</option>
+                                                <option>Nairobi</option>
+                                                <option>Mombasa</option>
+                                                <option>Kisumu</option>
+                                                <option>Nakuru</option>
+                                                <option>Uasin Gishu</option>
+                                                <option>Kiambu</option>
+                                                <option>Machakos</option>
+                                                <option>Kajiado</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Constituency of Voter Registration <span class="text-red-500">*</span></label>
+                                            <input type="text" name="voterConstituency" required placeholder="Constituency"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Ward of Voter Registration <span class="text-red-500">*</span></label>
+                                            <input type="text" name="voterWard" required placeholder="Ward"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+
+                                    <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200">
+                                        <h4 class="font-semibold text-gray-800 mb-3">Recruiter's Details (Optional)</h4>
+                                        <p class="text-sm text-gray-600 mb-4">If you were referred by an existing party member, please provide their details below.</p>
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                            <div>
+                                                <label class="block text-sm font-semibold text-gray-700 mb-2">Recruiter Name</label>
+                                                <input type="text" name="recruiterName" placeholder="Name of recruiter"
+                                                    class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                            </div>
+                                            <div>
+                                                <label class="block text-sm font-semibold text-gray-700 mb-2">Recruiter ID No.</label>
+                                                <input type="text" name="recruiterId" placeholder="Recruiter's ID Number"
+                                                    class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-between mt-8">
+                                    <button type="button" class="prev-step bg-gray-200 text-gray-700 px-6 py-3 rounded-xl hover:bg-gray-300 transition-all font-semibold">
+                                        <i class="fas fa-arrow-left mr-2"></i> Back
+                                    </button>
+                                    <button type="button" class="next-step bg-gradient-to-r from-nip-purple to-nip-green text-white px-6 py-3 rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1 font-semibold">
+                                        Next: Declaration <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Declaration & Review -->
+                            <div class="form-step hidden" data-step="4">
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <span class="text-white font-bold">B</span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Declaration & Review</h3>
+                                </div>
+
+                                <!-- Review Summary -->
+                                <div class="bg-gray-50 rounded-2xl p-6 mb-6 border border-gray-200">
+                                    <h4 class="font-semibold text-lg text-gray-800 mb-4">Review Your Information</h4>
+                                    <div id="reviewContent" class="space-y-4 text-sm"></div>
+                                </div>
+
+                                <!-- Declaration -->
+                                <div class="bg-purple-50 rounded-2xl p-6 mb-6">
+                                    <p class="text-gray-700 mb-4 leading-relaxed font-medium">
+                                        I hereby apply to become a member of the National Integration Party (NIP). I declare that:
+                                    </p>
+                                    <ul class="space-y-3 text-gray-700 ml-4">
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3 text-lg"></i>
+                                            <span>I am a Kenyan citizen and a registered voter.</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3 text-lg"></i>
+                                            <span>I am not a member of any other political party.</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3 text-lg"></i>
+                                            <span>The information provided above is true and correct.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="flex items-start space-x-3 p-4 bg-purple-50 rounded-xl border-2 border-nip-purple mb-6">
+                                    <input type="checkbox" id="declaration" name="declaration" required
+                                        class="w-5 h-5 mt-1 text-nip-purple border-gray-300 rounded focus:ring-nip-purple cursor-pointer">
+                                    <label for="declaration" class="text-sm text-gray-700 cursor-pointer">
+                                        <span class="font-bold text-gray-800">I agree to the declaration above</span> and confirm that I meet all requirements for membership in the National Integration Party. I also agree to abide by the Party Constitution and <a href="#" class="text-nip-purple hover:underline font-semibold">Terms & Conditions</a>.
+                                    </label>
+                                </div>
+
+                                <div class="flex justify-between">
+                                    <button type="button" class="prev-step bg-gray-200 text-gray-700 px-6 py-3 rounded-xl hover:bg-gray-300 transition-all font-semibold">
+                                        <i class="fas fa-arrow-left mr-2"></i> Back
+                                    </button>
+                                    <button type="submit" class="bg-gradient-to-r from-nip-green to-nip-green-dark text-white px-8 py-3 rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold text-lg">
+                                        Submit Application <i class="fas fa-check-circle ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Benefits Card -->
+                <div class="mt-8 bg-gradient-to-r from-nip-green to-nip-green-dark text-white rounded-2xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-center">Membership Benefits</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-id-card text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Official Membership Card</h4>
+                            <p class="text-sm text-green-100">Receive your official NIP membership credentials</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Party Participation</h4>
+                            <p class="text-sm text-green-100">Vote in primaries and shape party direction</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-bullhorn text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Direct Updates</h4>
+                            <p class="text-sm text-green-100">Priority access to party news and leadership</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl border border-gray-200">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-green-100 to-green-200 rounded-full flex items-center justify-center mx-auto mb-4 shadow-inner">
+                    <i class="fas fa-check text-green-600 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">Application Submitted!</h3>
+                <p class="text-gray-600 mb-6">Thank you for applying to join the National Integration Party! Your application has been submitted successfully. You will receive confirmation via email or phone shortly.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-3">
+                    <button id="closeModal" class="bg-gray-200 text-gray-700 px-6 py-3 rounded-xl hover:bg-gray-300 transition font-semibold">
+                        Close
+                    </button>
+                    <a href="nip-index.html">
+                        <button class="bg-gradient-to-r from-nip-purple to-nip-green text-white px-6 py-3 rounded-xl hover:shadow-lg transition font-semibold">
+                            <i class="fas fa-home mr-2"></i> Back to Home
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-10 pb-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <div
+                    class="w-10 h-10 rounded-lg bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                    <i class="fas fa-grapes text-white text-lg"></i>
+                </div>
+                <h2 class="text-xl font-bold">NIP</h2>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 National Integration Party. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentStep = 1;
+        const totalSteps = 4;
+
+        // Wait for DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Show/hide NCPWD field based on disability selection
+            document.getElementById('disabilitySelect').addEventListener('change', function() {
+                const ncpwdField = document.getElementById('ncpwdField');
+                if (this.value === 'yes') {
+                    ncpwdField.classList.remove('hidden');
+                } else {
+                    ncpwdField.classList.add('hidden');
+                }
+            });
+
+            // Next step buttons - using event delegation
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('next-step') || e.target.closest('.next-step')) {
+                    const button = e.target.classList.contains('next-step') ? e.target : e.target.closest('.next-step');
+                    if (validateStep(currentStep)) {
+                        goToStep(currentStep + 1);
+                    }
+                }
+            });
+
+            // Previous step buttons - using event delegation
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('prev-step') || e.target.closest('.prev-step')) {
+                    goToStep(currentStep - 1);
+                }
+            });
+
+            // Form submission
+            document.getElementById('membershipForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                if (!document.getElementById('declaration').checked) {
+                    alert('Please accept the declaration to proceed with membership application.');
+                    return;
+                }
+
+                // Show success modal
+                document.getElementById('successModal').classList.remove('hidden');
+            });
+
+            // Close modal
+            document.getElementById('closeModal').addEventListener('click', function() {
+                document.getElementById('successModal').classList.add('hidden');
+                document.getElementById('membershipForm').reset();
+                goToStep(1);
+            });
+
+            // Initialize
+            goToStep(1);
+        });
+
+        function validateStep(step) {
+            const currentStepElement = document.querySelector(`.form-step[data-step="${step}"]`);
+            const requiredFields = currentStepElement.querySelectorAll('[required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    field.classList.remove('border-red-500');
+                }
+            });
+
+            if (!isValid) {
+                alert('Please fill in all required fields before proceeding.');
+            }
+
+            return isValid;
+        }
+
+        function goToStep(step) {
+            if (step < 1 || step > totalSteps) return;
+
+            // Hide all steps
+            document.querySelectorAll('.form-step').forEach(el => {
+                el.classList.add('hidden');
+                el.classList.remove('active');
+            });
+
+            // Show current step
+            const targetStep = document.querySelector(`.form-step[data-step="${step}"]`);
+            targetStep.classList.remove('hidden');
+            targetStep.classList.add('active');
+
+            // Update progress indicators
+            document.querySelectorAll('.step-indicator').forEach((indicator, index) => {
+                const stepNumber = index + 1;
+                const circle = indicator.querySelector('div');
+                const text = indicator.querySelector('span');
+                const numberSpan = indicator.querySelector('.step-number');
+                const checkIcon = indicator.querySelector('.step-check');
+
+                if (stepNumber < step) {
+                    // Completed step
+                    circle.className = 'w-12 h-12 rounded-full bg-gradient-to-br from-nip-green to-nip-green-dark text-white flex items-center justify-center font-bold shadow-md';
+                    text.className = 'text-sm mt-2 text-nip-green font-medium';
+                    numberSpan.classList.add('hidden');
+                    checkIcon.classList.remove('hidden');
+                } else if (stepNumber === step) {
+                    // Current step
+                    circle.className = 'w-12 h-12 rounded-full bg-gradient-to-br from-nip-purple to-nip-green text-white flex items-center justify-center font-bold shadow-md';
+                    text.className = 'text-sm mt-2 text-nip-purple font-medium';
+                    numberSpan.classList.remove('hidden');
+                    checkIcon.classList.add('hidden');
+                } else {
+                    // Future step
+                    circle.className = 'w-12 h-12 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center font-bold';
+                    text.className = 'text-sm mt-2 text-gray-500';
+                    numberSpan.classList.remove('hidden');
+                    checkIcon.classList.add('hidden');
+                }
+            });
+
+            // Update connector lines
+            const connectors = document.querySelectorAll('.flex-1.h-1');
+            connectors.forEach((connector, index) => {
+                if (index < step - 1) {
+                    connector.className = 'flex-1 h-1 bg-gradient-to-r from-nip-green to-nip-green-dark mx-2';
+                } else {
+                    connector.className = 'flex-1 h-1 bg-gray-200 mx-2';
+                }
+            });
+
+            // If step 4, populate review
+            if (step === 4) {
+                populateReview();
+            }
+
+            currentStep = step;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function populateReview() {
+            const formData = new FormData(document.getElementById('membershipForm'));
+            const reviewContent = document.getElementById('reviewContent');
+            
+            const sections = [
+                {
+                    title: 'Personal Information',
+                    fields: [
+                        { name: 'fullName', label: 'Full Name' },
+                        { name: 'idNumber', label: 'ID/Passport Number' },
+                        { name: 'dob', label: 'Date of Birth' },
+                        { name: 'gender', label: 'Gender' },
+                        { name: 'phone', label: 'Phone Number' },
+                        { name: 'email', label: 'Email Address' }
+                    ]
+                },
+                {
+                    title: 'Current Residence',
+                    fields: [
+                        { name: 'residenceCounty', label: 'County' },
+                        { name: 'residenceConstituency', label: 'Constituency' },
+                        { name: 'residenceWard', label: 'Ward' },
+                        { name: 'hasDisability', label: 'Disability' },
+                        { name: 'ncpwdNumber', label: 'NCPWD Number' },
+                        { name: 'religion', label: 'Religion' }
+                    ]
+                },
+                {
+                    title: 'Voter Registration',
+                    fields: [
+                        { name: 'voterCounty', label: 'County' },
+                        { name: 'voterConstituency', label: 'Constituency' },
+                        { name: 'voterWard', label: 'Ward' }
+                    ]
+                },
+                {
+                    title: 'Recruiter Information',
+                    fields: [
+                        { name: 'recruiterName', label: 'Recruiter Name' },
+                        { name: 'recruiterId', label: 'Recruiter ID' }
+                    ]
+                }
+            ];
+
+            let html = '';
+            sections.forEach(section => {
+                html += `<div class="mb-4">
+                    <h5 class="font-semibold text-gray-700 mb-2">${section.title}</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">`;
+                
+                section.fields.forEach(field => {
+                    const value = formData.get(field.name);
+                    if (value) {
+                        html += `<div>
+                            <span class="text-gray-600">${field.label}:</span>
+                            <span class="font-medium text-gray-800 ml-2">${value}</span>
+                        </div>`;
+                    }
+                });
+                
+                html += `</div></div>`;
+            });
+
+            reviewContent.innerHTML = html;
+        }
+
+        function validateStep(step) {
+            const currentStepElement = document.querySelector(`.form-step[data-step="${step}"]`);
+            const requiredFields = currentStepElement.querySelectorAll('[required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.classList.add('border-red-500');
+                    isValid = false;
+                } else {
+                    field.classList.remove('border-red-500');
+                }
+            });
+
+            if (!isValid) {
+                alert('Please fill in all required fields before proceeding.');
+            }
+
+            return isValid;
+        }
+
+        function goToStep(step) {
+            if (step < 1 || step > totalSteps) return;
+
+            // Hide all steps
+            document.querySelectorAll('.form-step').forEach(el => {
+                el.classList.add('hidden');
+                el.classList.remove('active');
+            });
+
+            // Show current step
+            const targetStep = document.querySelector(`.form-step[data-step="${step}"]`);
+            targetStep.classList.remove('hidden');
+            targetStep.classList.add('active');
+
+            // Update progress indicators
+            document.querySelectorAll('.step-indicator').forEach((indicator, index) => {
+                const stepNumber = index + 1;
+                const circle = indicator.querySelector('div');
+                const text = indicator.querySelector('span');
+                const numberSpan = indicator.querySelector('.step-number');
+                const checkIcon = indicator.querySelector('.step-check');
+
+                if (stepNumber < step) {
+                    // Completed step
+                    circle.className = 'w-12 h-12 rounded-full bg-gradient-to-br from-nip-green to-nip-green-dark text-white flex items-center justify-center font-bold shadow-md';
+                    text.className = 'text-sm mt-2 text-nip-green font-medium';
+                    numberSpan.classList.add('hidden');
+                    checkIcon.classList.remove('hidden');
+                } else if (stepNumber === step) {
+                    // Current step
+                    circle.className = 'w-12 h-12 rounded-full bg-gradient-to-br from-nip-purple to-nip-green text-white flex items-center justify-center font-bold shadow-md';
+                    text.className = 'text-sm mt-2 text-nip-purple font-medium';
+                    numberSpan.classList.remove('hidden');
+                    checkIcon.classList.add('hidden');
+                } else {
+                    // Future step
+                    circle.className = 'w-12 h-12 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center font-bold';
+                    text.className = 'text-sm mt-2 text-gray-500';
+                    numberSpan.classList.remove('hidden');
+                    checkIcon.classList.add('hidden');
+                }
+            });
+
+            // Update connector lines
+            const connectors = document.querySelectorAll('.flex-1.h-1');
+            connectors.forEach((connector, index) => {
+                if (index < step - 1) {
+                    connector.className = 'flex-1 h-1 bg-gradient-to-r from-nip-green to-nip-green-dark mx-2';
+                } else {
+                    connector.className = 'flex-1 h-1 bg-gray-200 mx-2';
+                }
+            });
+
+            // If step 4, populate review
+            if (step === 4) {
+                populateReview();
+            }
+
+            currentStep = step;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function populateReview() {
+            const formData = new FormData(document.getElementById('membershipForm'));
+            const reviewContent = document.getElementById('reviewContent');
+            
+            const sections = [
+                {
+                    title: 'Personal Information',
+                    fields: [
+                        { name: 'fullName', label: 'Full Name' },
+                        { name: 'idNumber', label: 'ID/Passport Number' },
+                        { name: 'dob', label: 'Date of Birth' },
+                        { name: 'gender', label: 'Gender' },
+                        { name: 'phone', label: 'Phone Number' },
+                        { name: 'email', label: 'Email Address' }
+                    ]
+                },
+                {
+                    title: 'Current Residence',
+                    fields: [
+                        { name: 'residenceCounty', label: 'County' },
+                        { name: 'residenceConstituency', label: 'Constituency' },
+                        { name: 'residenceWard', label: 'Ward' },
+                        { name: 'hasDisability', label: 'Disability' },
+                        { name: 'ncpwdNumber', label: 'NCPWD Number' },
+                        { name: 'religion', label: 'Religion' }
+                    ]
+                },
+                {
+                    title: 'Voter Registration',
+                    fields: [
+                        { name: 'voterCounty', label: 'County' },
+                        { name: 'voterConstituency', label: 'Constituency' },
+                        { name: 'voterWard', label: 'Ward' }
+                    ]
+                },
+                {
+                    title: 'Recruiter Information',
+                    fields: [
+                        { name: 'recruiterName', label: 'Recruiter Name' },
+                        { name: 'recruiterId', label: 'Recruiter ID' }
+                    ]
+                }
+            ];
+
+            let html = '';
+            sections.forEach(section => {
+                html += `<div class="mb-4">
+                    <h5 class="font-semibold text-gray-700 mb-2">${section.title}</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">`;
+                
+                section.fields.forEach(field => {
+                    const value = formData.get(field.name);
+                    if (value) {
+                        html += `<div>
+                            <span class="text-gray-600">${field.label}:</span>
+                            <span class="font-medium text-gray-800 ml-2">${value}</span>
+                        </div>`;
+                    }
+                });
+                
+                html += `</div></div>`;
+            });
+
+            reviewContent.innerHTML = html;
+        }
+        });
+    </script>
+</body>
+
+</html>

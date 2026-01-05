@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Media - National Integration Party</title>
+    <link rel="shortcut icon" href="Logo/nip-favicon.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nip-purple': '#7C3AED',
+                        'nip-purple-dark': '#5B21B6',
+                        'nip-green': '#10B981',
+                        'nip-green-dark': '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .news-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center">
+                        <i class="fas fa-grapes text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1
+                            class="text-2xl font-bold bg-gradient-to-r from-nip-purple to-nip-green bg-clip-text text-transparent">
+                            NIP</h1>
+                        <p class="text-xs text-gray-600">Pamoja Tunainuka</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="nip-index.html" class="text-gray-700 hover:text-nip-purple transition-colors">Home</a>
+                    <a href="nip-about.html" class="text-gray-700 hover:text-nip-purple transition-colors">About Us</a>
+                    <a href="nip-news.html" class="text-nip-purple font-semibold">News & Media</a>
+                    <a href="nip-contact.html" class="text-gray-700 hover:text-nip-purple transition-colors">Contact</a>
+                    <a href="nip-volunteer.html"
+                        class="px-6 py-2 bg-gradient-to-r from-nip-purple to-nip-green text-white rounded-full hover:shadow-lg transition-all">Register</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4 animate-fade-in-up">News & Media</h1>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto animate-fade-in-up" style="animation-delay: 0.1s;">
+                    Stay informed about the National Integration Party's latest developments, policy announcements, and
+                    community activities across Kenya.
+                </p>
+            </div>
+
+            <!-- Featured Article -->
+            <div class="max-w-6xl mx-auto mb-16 animate-fade-in-up" style="animation-delay: 0.2s;">
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
+                    <div
+                        class="lg:w-1/2 h-64 lg:h-auto bg-gradient-to-br from-nip-purple to-nip-green flex items-center justify-center">
+                        <i class="fas fa-bullhorn text-white text-9xl opacity-20"></i>
+                    </div>
+                    <div class="lg:w-1/2 p-8 lg:p-12">
+                        <span
+                            class="inline-block px-3 py-1 bg-purple-100 text-nip-purple text-xs font-bold rounded-full mb-4">FEATURED
+                            UPDATE</span>
+                        <h2
+                            class="text-3xl font-bold text-gray-800 mb-4 hover:text-nip-purple transition-colors cursor-pointer">
+                            Unveiling the 2026 Vision for Economic Empowerment</h2>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Following extensive consultations with grassroots leaders and economic experts, NIP has
+                            released its comprehensive roadmap for national economic recovery focused on inclusivity and
+                            youth opportunities...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="fas fa-calendar-alt mr-2 text-nip-purple"></i>
+                                <span>January 4, 2026</span>
+                            </div>
+                            <button class="text-nip-purple font-bold hover:underline">Read Full Story <i
+                                    class="fas fa-arrow-right ml-1"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News Grid -->
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden news-card transition-all duration-300">
+                    <div class="h-48 bg-purple-100 flex items-center justify-center">
+                        <i class="fas fa-handshake text-nip-purple text-5xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-bold text-nip-green mb-2 uppercase tracking-wider">Grassroots</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 line-clamp-2">Building Bridges in Mombasa: A
+                            Dialogue for Unity</h3>
+                        <p class="text-sm text-gray-600 mb-4 line-clamp-3">Our coastal team hosted a successful town
+                            hall meeting addressing the unique challenges faced by the region and how our pillars of
+                            integration... </p>
+                        <div class="flex items-center text-xs text-gray-400">
+                            <i class="fas fa-clock mr-1"></i> 2 days ago
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden news-card transition-all duration-300">
+                    <div class="h-48 bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-users text-nip-green text-5xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-bold text-nip-purple mb-2 uppercase tracking-wider">Youth Empowerment
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 line-clamp-2">Digital Literacy Initiative for
+                            Rural Communities</h3>
+                        <p class="text-sm text-gray-600 mb-4 line-clamp-3">NIP launches a pilot program to provide
+                            digital skills training to youth in rural areas, bridging the technological divide and
+                            creating... </p>
+                        <div class="flex items-center text-xs text-gray-400">
+                            <i class="fas fa-clock mr-1"></i> 5 days ago
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden news-card transition-all duration-300">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-balance-scale text-blue-500 text-5xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-bold text-blue-600 mb-2 uppercase tracking-wider">Policy</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 line-clamp-2">Proposed Reforms for Local
+                            Governance Transparency</h3>
+                        <p class="text-sm text-gray-600 mb-4 line-clamp-3">The party legal affairs committee has
+                            submitted a memorandum on enhancing accountability in county management systems to ensure...
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400">
+                            <i class="fas fa-clock mr-1"></i> 1 week ago
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden news-card transition-all duration-300">
+                    <div class="h-48 bg-orange-50 flex items-center justify-center">
+                        <i class="fas fa-microphone text-orange-400 text-5xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-bold text-orange-600 mb-2 uppercase tracking-wider">Media</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 line-clamp-2">Chairman's Interview on Citizen
+                            TV: The Path Forward</h3>
+                        <p class="text-sm text-gray-600 mb-4 line-clamp-3">Watch the full highlight of Hon. Chairman's
+                            recent interview discussing national integration and the party's upcoming convention... </p>
+                        <div class="flex items-center text-xs text-gray-400">
+                            <i class="fas fa-clock mr-1"></i> Dec 20, 2025
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden news-card transition-all duration-300">
+                    <div class="h-48 bg-red-50 flex items-center justify-center">
+                        <i class="fas fa-heart text-red-400 text-5xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-bold text-red-600 mb-2 uppercase tracking-wider">Community</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3 line-clamp-2">Successful Blood Donation Drive in
+                            Nairobi</h3>
+                        <p class="text-sm text-gray-600 mb-4 line-clamp-3">In partnership with the Kenya Red Cross, NIP
+                            members and volunteers mobilized to support our national health facilities during the...
+                        </p>
+                        <div class="flex items-center text-xs text-gray-400">
+                            <i class="fas fa-clock mr-1"></i> Dec 15, 2025
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination Placeholder -->
+                <div class="flex items-center justify-center h-full">
+                    <button
+                        class="px-8 py-3 border-2 border-nip-purple text-nip-purple rounded-full font-bold hover:bg-nip-purple hover:text-white transition-all">Load
+                        More Articles</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8 border-t border-gray-800 mt-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center mb-6">
+                <div
+                    class="w-10 h-10 rounded-lg bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                    <i class="fas fa-grapes text-white text-lg"></i>
+                </div>
+                <h2 class="text-xl font-bold">NIP Newsroom</h2>
+            </div>
+            <p class="text-gray-500 mb-8 max-w-sm mx-auto">Providing official updates and perspectives from the National
+                Integration Party.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-nip-purple transition-colors"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="#" class="text-gray-400 hover:text-red-500 transition-colors"><i
+                        class="fab fa-youtube"></i></a>
+                <a href="#" class="text-gray-400 hover:text-pink-500 transition-colors"><i
+                        class="fab fa-instagram"></i></a>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-gray-600 text-xs">
+                &copy; 2026 National Integration Party. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Member - National Integration Party</title>
+    <link rel="shortcut icon" href="Logo/nip-favicon.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nip-purple': '#6a1b9a',
+                        'nip-purple-dark': '#5B21B6',
+                        'nip-green': '#10B981',
+                        'nip-green-dark': '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div
+                        class="w-12 h-12 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center">
+                        <i class="fas fa-grapes text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1
+                            class="text-2xl font-bold bg-gradient-to-r from-nip-purple to-nip-green bg-clip-text text-transparent">
+                            NIP</h1>
+                        <p class="text-xs text-gray-600">Pamoja Tunainuka</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="nip-index.html" class="text-gray-700 hover:text-nip-purple transition-colors">Home</a>
+                    <a href="nip-about.html" class="text-gray-700 hover:text-nip-purple transition-colors">About Us</a>
+                    <a href="nip-news.html" class="text-gray-700 hover:text-nip-purple transition-colors">News &
+                        Media</a>
+                    <a href="nip-contact.html" class="text-gray-700 hover:text-nip-purple transition-colors">Contact</a>
+                    <a href="nip-volunteer.html" class="text-nip-purple font-semibold">Register</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <!-- Header Card -->
+                <div class="bg-gradient-to-br from-nip-purple to-nip-purple-dark text-white rounded-3xl p-8 mb-8 shadow-2xl">
+                    <div class="text-center">
+                        <h2 class="text-4xl font-bold mb-4">Membership Recruitment Form (PPM1)</h2>
+                        <p class="text-purple-100 text-lg">Join the National Integration Party - Pamoja Tunainuka</p>
+                    </div>
+                </div>
+
+                <!-- Main Form Card -->
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                    <div class="p-8 lg:p-12">
+                        <form id="membershipForm" class="space-y-10">
+                            
+                            <!-- Part A: Personal Details -->
+                            <div>
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <span class="text-white font-bold">A</span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Personal Details of Prospective Member</h3>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div class="md:col-span-2">
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name <span class="text-red-500">*</span></label>
+                                        <input type="text" name="fullName" required placeholder="Enter your full name"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">National ID/Passport No. <span class="text-red-500">*</span></label>
+                                        <input type="text" name="idNumber" required placeholder="ID or Passport Number"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Date of Birth <span class="text-red-500">*</span></label>
+                                        <input type="date" name="dob" required
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Gender <span class="text-red-500">*</span></label>
+                                        <select name="gender" required
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                            <option value="">Select Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number <span class="text-red-500">*</span></label>
+                                        <input type="tel" name="phone" required placeholder="+254 7XX XXX XXX"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                                        <input type="email" name="email" placeholder="your.email@example.com"
+                                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                    </div>
+                                </div>
+
+                                <!-- Residence Information -->
+                                <div class="mt-8">
+                                    <h4 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
+                                        <i class="fas fa-home text-nip-purple mr-2"></i>
+                                        Current Residence
+                                    </h4>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">County of Residence <span class="text-red-500">*</span></label>
+                                            <select name="residenceCounty" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="">Select County</option>
+                                                <option>Nairobi</option>
+                                                <option>Mombasa</option>
+                                                <option>Kisumu</option>
+                                                <option>Nakuru</option>
+                                                <option>Uasin Gishu</option>
+                                                <option>Kiambu</option>
+                                                <option>Machakos</option>
+                                                <option>Kajiado</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Constituency <span class="text-red-500">*</span></label>
+                                            <input type="text" name="residenceConstituency" required placeholder="Your Constituency"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Ward <span class="text-red-500">*</span></label>
+                                            <input type="text" name="residenceWard" required placeholder="Your Ward"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Voter Registration Information -->
+                                <div class="mt-8">
+                                    <h4 class="text-lg font-bold text-gray-700 mb-4 flex items-center">
+                                        <i class="fas fa-vote-yea text-nip-purple mr-2"></i>
+                                        Voter Registration Details
+                                    </h4>
+                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">County of Voter Registration <span class="text-red-500">*</span></label>
+                                            <select name="voterCounty" required
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="">Select County</option>
+                                                <option>Nairobi</option>
+                                                <option>Mombasa</option>
+                                                <option>Kisumu</option>
+                                                <option>Nakuru</option>
+                                                <option>Uasin Gishu</option>
+                                                <option>Kiambu</option>
+                                                <option>Machakos</option>
+                                                <option>Kajiado</option>
+                                                <option>Other</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Constituency of Voter Registration <span class="text-red-500">*</span></label>
+                                            <input type="text" name="voterConstituency" required placeholder="Constituency"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Ward of Voter Registration <span class="text-red-500">*</span></label>
+                                            <input type="text" name="voterWard" required placeholder="Ward"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Additional Information -->
+                                <div class="mt-8">
+                                    <h4 class="text-lg font-bold text-gray-700 mb-4">Additional Information</h4>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Do you have a disability?</label>
+                                            <select name="hasDisability" id="disabilitySelect"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                                <option value="no">No</option>
+                                                <option value="yes">Yes</option>
+                                            </select>
+                                        </div>
+                                        <div id="ncpwdField" class="hidden">
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">NCPWD Number</label>
+                                            <input type="text" name="ncpwdNumber" placeholder="Enter NCPWD Number"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Religion (Optional)</label>
+                                            <input type="text" name="religion" placeholder="Your Religion"
+                                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple focus:bg-white outline-none transition-all">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Part B: Declaration -->
+                            <div>
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <span class="text-white font-bold">B</span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Declaration by Prospective Member</h3>
+                                </div>
+
+                                <div class="bg-purple-50 rounded-2xl p-6 mb-6">
+                                    <p class="text-gray-700 mb-4 leading-relaxed">
+                                        I hereby apply to become a member of the National Integration Party (NIP). I declare that:
+                                    </p>
+                                    <ul class="space-y-2 text-gray-700 ml-4">
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3"></i>
+                                            <span>I am a Kenyan citizen and a registered voter.</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3"></i>
+                                            <span>I am not a member of any other political party.</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <i class="fas fa-check-circle text-nip-green mt-1 mr-3"></i>
+                                            <span>The information provided above is true and correct.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="flex items-start space-x-3 p-4 bg-purple-50 rounded-xl border-2 border-nip-purple">
+                                    <input type="checkbox" id="declaration" name="declaration" required
+                                        class="w-5 h-5 mt-1 text-nip-purple border-gray-300 rounded focus:ring-nip-purple cursor-pointer">
+                                    <label for="declaration" class="text-sm text-gray-700 cursor-pointer">
+                                        <span class="font-bold text-gray-800">I agree to the declaration above</span> and confirm that I meet all requirements for membership in the National Integration Party. I also agree to abide by the Party Constitution and <a href="#" class="text-nip-purple hover:underline font-semibold">Terms & Conditions</a>.
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Part C: Recruiter's Details -->
+                            <div>
+                                <div class="flex items-center mb-6 pb-4 border-b-2 border-nip-purple">
+                                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                                        <span class="text-white font-bold">C</span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-gray-800">Recruiter's Details (Optional)</h3>
+                                </div>
+
+                                <div class="bg-gray-50 rounded-2xl p-6">
+                                    <p class="text-sm text-gray-600 mb-4">If you were referred by an existing party member, please provide their details below.</p>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Recruiter Name</label>
+                                            <input type="text" name="recruiterName" placeholder="Name of recruiter"
+                                                class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-semibold text-gray-700 mb-2">Recruiter ID No.</label>
+                                            <input type="text" name="recruiterId" placeholder="Recruiter's ID Number"
+                                                class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-nip-purple outline-none transition-all">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="pt-6">
+                                <button type="submit"
+                                    class="w-full py-4 bg-gradient-to-r from-nip-purple to-nip-green text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1">
+                                    Submit Membership Application <i class="fas fa-check-circle ml-2"></i>
+                                </button>
+                                <p class="text-center text-sm text-gray-500 mt-4">
+                                    <i class="fas fa-lock mr-1"></i>
+                                    Your information is secure and will be used only for party membership purposes.
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Benefits Card -->
+                <div class="mt-8 bg-gradient-to-r from-nip-green to-nip-green-dark text-white rounded-2xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-center">Membership Benefits</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-id-card text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Official Membership Card</h4>
+                            <p class="text-sm text-green-100">Receive your official NIP membership credentials</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Party Participation</h4>
+                            <p class="text-sm text-green-100">Vote in primaries and shape party direction</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-bullhorn text-3xl"></i>
+                            </div>
+                            <h4 class="font-bold mb-2">Direct Updates</h4>
+                            <p class="text-sm text-green-100">Priority access to party news and leadership</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-10 pb-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <div
+                    class="w-10 h-10 rounded-lg bg-gradient-to-r from-nip-purple to-nip-green flex items-center justify-center mr-3">
+                    <i class="fas fa-grapes text-white text-lg"></i>
+                </div>
+                <h2 class="text-xl font-bold">NIP</h2>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 National Integration Party. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Show/hide NCPWD field based on disability selection
+        document.getElementById('disabilitySelect').addEventListener('change', function() {
+            const ncpwdField = document.getElementById('ncpwdField');
+            if (this.value === 'yes') {
+                ncpwdField.classList.remove('hidden');
+            } else {
+                ncpwdField.classList.add('hidden');
+            }
+        });
+
+        // Form submission handler
+        document.getElementById('membershipForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Check if declaration is checked
+            if (!document.getElementById('declaration').checked) {
+                alert('Please accept the declaration to proceed with membership application.');
+                return;
+            }
+
+            // Here you would typically send the form data to your server
+            alert('Thank you for applying to join the National Integration Party! Your application has been submitted successfully. You will receive confirmation via email or phone shortly.');
+            
+            // Optionally reset the form
+            // this.reset();
+        });
+    </script>
+</body>
+
+</html>
